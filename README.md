@@ -1,5 +1,5 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=36a81d&height=120&section=header"/>
-
+ 
 <div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com/?color=36a81d&size=28&center=true&vCenter=true&width=1000&lines=Olá,+sou+Pedro+Henrique;Desenvolvedor+Full+Stack+%7C+Machine+Learning;Bacharelando+em+Ciência+da+Computação+-+IFCE"/>
